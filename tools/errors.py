@@ -7,3 +7,7 @@ class ToolError(Exception):
 
 class PathOutsideRootError(ToolError):
     """La ruta solicitada se sale de la raíz del proyecto."""
+
+
+class ApprovalRequiredError(ToolError):
+    """El comando es potencialmente destructivo y el usuario no lo aprobó."""
